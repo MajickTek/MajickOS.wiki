@@ -1,0 +1,1 @@
+XSCRIPT is the scripting language controlling XUI. It has wrappings for the entire XUI API and is used for creating application layouts (similar to XML in Android), although it can, with some difficulty, create standalone applications.
