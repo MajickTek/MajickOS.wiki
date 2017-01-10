@@ -1,1 +1,0 @@
-MajickOS Home Page
