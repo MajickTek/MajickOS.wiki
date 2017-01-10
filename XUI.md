@@ -1,0 +1,1 @@
+XUI stands for the eXtensible User Interface. It is the GUI and core of MajickOS. It's based of of a bunch of different libraries and frameworks for creating cross-platform GUIs in C, although it supports bindings of different programming languages as supported by the APIs.
