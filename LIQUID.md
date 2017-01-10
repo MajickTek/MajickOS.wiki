@@ -1,0 +1,1 @@
+LIQUID is the default theme used by XGUI, XSCRIPT, and CLIPPY. It is a reconfigurable theme based around combinations of different themes from different GUI APIs. It is meant to be a sleek, clean interface, going for not the same look, but the same approach as Apple's AQUA: Simple, elegant, fast, and sleek.
