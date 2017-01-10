@@ -1,0 +1,1 @@
+XGUI is a set of APIs controlling the Graphical User Interface of MajickOS. It is managed through code by the OS and through XSCRIPT by applications.
