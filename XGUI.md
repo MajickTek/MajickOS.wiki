@@ -1,1 +1,1 @@
-XGUI is a set of APIs controlling the Graphical User Interface of MajickOS. It is managed through code by the OS and through XSCRIPT by applications. Window managers and themes of any kind are managed through external programs that create them, such as CLIPPY and LIQUID.
+XGUI is a set of APIs controlling the Graphical User Interface/User Experience of MajickOS. It is managed through code by the OS and through XSCRIPT by applications. Window managers and themes of any kind are managed through external programs that create them, such as CLIPPY and LIQUID.
