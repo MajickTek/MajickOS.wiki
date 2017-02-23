@@ -1,11 +1,17 @@
 The Registry controls settings for applications and the system itself and can be accessed/modified in code using the Registry API (C/C++) or via the regedit application (not Microsoft RegEdit, this is much different). The base Registers (as they are called) are listed below:
 
 sh - Shell
+
 ch - Permissions
+
 x - System
+
 prg - Programs
+
 shx - System Shell
+
 chx - System Permissions
+
 prgx - System Programs
 
 A typical Register Hierarchy would be like this:
