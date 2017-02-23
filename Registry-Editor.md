@@ -1,0 +1,3 @@
+Registry Editor is the GUI program similar to the command-line program regedit. They are not the same executable, and running regedit in the GUI terminal does not launch the GUI program.
+
+Registry Editor looks much like a file browser. On the left, a visual hierarchy will be shown of the Registry. You can navigate this hierarchy the same way you normally would in any file browser. When a key is selected, its values will be shown in the Editor on the right. There will be a "+" and a "-" button, which will allow you to add a value of any supported type. The supported types will depend on what the Registry API supports.
