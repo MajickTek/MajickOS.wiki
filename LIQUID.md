@@ -1,1 +1,3 @@
 LIQUID is the default theme used by XGUI, XSCRIPT, and CLIPPY. It is a reconfigurable theme based around combinations of different themes from different GUI APIs. It is meant to be a sleek, clean interface, going for not the same look, but the same approach as Apple's AQUA: Simple, elegant, fast, and sleek.
+
+The theme design (and all of the included alternative themes) is based on [Joseph Marlin's WSBE](http://github.com/JMarlin/WSBE/). The WSBE code is based off of [his set of tutorials at Track Zero](http://trackze.ro).
