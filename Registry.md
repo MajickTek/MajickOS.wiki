@@ -16,10 +16,11 @@ prgx - System Programs
 
 A typical Register Hierarchy would be like this:
 
-  prg
+* >prg
 
-   Program
+  * >Program
 
-    key
+    * >key
+
 
 where "Program" would be a SubRegister and "key" would be a data holder. For example: key could hold "this string", 1, or any other value.
