@@ -1,1 +1,3 @@
 CLIPPY is the default window manager that XGUI uses, and that XSCRIPT supports. Most applications in MajickOS should behave as if CLIPPY were running them. The only exception would be if the app is another window manager. More than one window manager can not run at once. To run another window manger, XUI will have to be launched in a different configuration. CLIPPY assumes that LIQUID is the theme being used. If it finds a different theme, it MAY act strangely.
+
+There core of this window manager is based on [Joseph Marlin's WSBE](http://github.com/JMarlin/WSBE/). The WSBE code is based off of [his set of tutorials at Track Zero](http://trackze.ro).
