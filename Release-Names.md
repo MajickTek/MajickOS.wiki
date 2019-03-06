@@ -10,4 +10,4 @@ Einsteinium
 
 Ultimatum
 
-The release names will be structured like so: MajickOS <codename> <version>
+The release names will be structured like so: MajickOS `<codename> <version>`
